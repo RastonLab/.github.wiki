@@ -9,7 +9,7 @@ The IDE of choice for this project is Visual Studio Code, or VSCode. Along with 
 To get the extensions press `control + shift + X` to navigate to the Extensions tab of VSCode. Then you can search for these extensions and install them right in VSCode!
 
 # Git Bash and GitHub Desktop
-Git Bash and Github Desktop will allow you to get code from the repositories, edit it locally, and then push commits to the remote repository. For more information on how these work, check out the [Git Tutorials](https://github.com/RastonLab/Virtual-Instruments/wiki/Onboarding#git-tutorials) on the Onboarding page for more info!  
+Git Bash and Github Desktop will allow you to get code from the repositories, edit it locally, and then push commits to the remote repository. For more information on how these work, check out the [Git Tutorials](https://github.com/RastonLab/.github/wiki/Onboarding#git-tutorials) on the Onboarding page for more info!  
 
 Here is [GitHub's tutorial](https://github.com/git-guides/install-git) for downloading Git Bash and GitHub Desktop for Windows, MacOS, and Linux.
 

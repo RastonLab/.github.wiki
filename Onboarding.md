@@ -58,4 +58,4 @@ Here are some resources to get you familiar with the basics of working in a git 
 * [Interactive Git Learning](https://learngitbranching.js.org/)
   * We recommend doing the sections labeled Intro and Ramping Up. We also recommend doing them while reading the Git Branching material!
 
-If you need to install GitHub Desktop or Git Bash, take a look at our [Git Bash and GitHub Desktop](https://github.com/RastonLab/Virtual-Instruments/wiki/Web-Developer-Tools#git-bash-and-github-desktop) section of the Tools page.
+If you need to install GitHub Desktop or Git Bash, take a look at our [Git Bash and GitHub Desktop](https://github.com/RastonLab/.github/wiki/Web-Developer-Tools#git-bash-and-github-desktop) section of the Tools page.
