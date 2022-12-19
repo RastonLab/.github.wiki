@@ -7,18 +7,20 @@ Here is some introductory material. You will need to be logged into the OSF page
 - [Dr. Raston's Introduction Video](https://osf.io/jafw4/)
 - [Introductory Slides](https://osf.io/vedw7/)
 
+---
+
 ### Here are the technologies we are using:
 
 - HTML
   - HyperText Markup Language
-  - Defines the structure of content on a webpage.
+  - Defines the structure of content on a webpage
   - [HTML in 100 Seconds](https://www.youtube.com/watch?v=ok-plXXHlWw)
 - CSS
   - Cascading Style Sheets
   - Describes the presentation of a document, for our case it is HTML
   - [CSS in 100 Seconds](https://www.youtube.com/watch?v=OEV8gMkCHXQ)
 - JavaScript
-  - A programming language used to implement dynamic features on web pages.
+  - A programming language used to implement dynamic features on web pages
   - [JavaScript in 100 Seconds](https://www.youtube.com/watch?v=DHjqpvDnNGE)
 - React
   - A JavaScript library for building user interfaces
@@ -37,14 +39,17 @@ Here is some introductory material. You will need to be logged into the OSF page
 
 # SCRUM
 
-This project currently functions under the SCRUM methodology for incremental development. Below are a few links that will take you through the SCRUM process:
+This project currently functions under the SCRUM methodology for incremental development. SCRUM is an agile programming methodology, meaning that changes are made in small increments. These small increments of work are called sprints. A sprint averages one to two weeks. The SCRUM methodology relies on the principle that at the end of each week a working, shippable product is produced.
 
+Below are a few links that will take you through the SCRUM process:
+
+- [Official SCRUM website](https://scrumguides.org/)
 - [SCRUM Intro Video](https://www.youtube.com/watch?v=9TycLR0TqFA)
 - [SCRUM Article](https://www.freecodecamp.org/news/scrum-for-startups-or-for-any-project-for-that-matter-93ad0db17a84/)
 
 # Codecademy
 
-Codecademy is home to courses for three programming languages (among many others) that are incredibly useful for this project:
+[Codecademy](https://www.codecademy.com/) is an online platform that offer free coding classes for many different languages, libraries, and frameworks. These courses provide an easily accessible introduction, or refresher, to technologies used in our projects.
 
 - [HTML](https://www.codecademy.com/learn/learn-html)
 - [CSS](https://www.codecademy.com/learn/learn-css)
