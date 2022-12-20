@@ -10,7 +10,9 @@ Contents
 
 - [React](https://github.com/RastonLab/.github/wiki/Tutorials#react-tutorials)
 
+  - [How to setup a Unix/Linux environment for React applications]()
   - [How to create a React application](https://github.com/RastonLab/.github/wiki/Tutorials#how-to-create-a-react-application)
+  - [How to update a React application's dependencies]()
   - [How to setup a GitHub Action to host a React application on GitHub Pages](https://github.com/RastonLab/.github/wiki/Tutorials#how-to-setup-a-github-action-to-host-a-react-application-on-github-pages)
 
 - [HTML/CSS/JS](https://github.com/RastonLab/.github/wiki/Tutorials#htmlcssjs-tutorials)
@@ -170,6 +172,31 @@ Now the following pull request will need to be reviewed and merged by a project 
 
 # React Tutorials
 
+## How to setup a Unix/Linux environment for React applications
+
+When installing [Node.js](https://nodejs.org/en/), it is recommended to also install a Node version manager (`nvm`). `nvm` allows developers to quickly and easily install different versions of node via the command line. [Here is the official nvm installation script.](https://github.com/nvm-sh/nvm#install--update-script)
+
+Check the previous link for the most up-to-date command. As of writing, this is the current installation command:
+
+```
+curl -o- https://raw.githubusercontent.com/nvm-sh/nvm/v0.39.2/install.sh | bash
+```
+
+After installation, restart your terminal instance. Next, we need to install the latest version of Node.js and verify the installation succeeded:
+
+```
+nvm install node
+node --version
+```
+
+### Other resources used
+
+- [All Over the Web](https://allover.twodee.org/)
+  - This online textbook was written by [Dr. Chris Johnson](https://www.jmu.edu/cise/people/faculty/johnson-chris.shtml) of the [James Madison University Department of Computer Science](https://www.jmu.edu/cise/cs/index.shtml).
+  - This textbook was used for his section of CS 347 - Web Development. The portion used for this guide is from the first section of Chapter 10, [Browserless JavaScript](https://allover.twodee.org/server-side-scripting/browserless-javascript/).
+
+---
+
 ## [How to create a React Application](https://reactjs.org/docs/create-a-new-react-app.html)
 
 1. Using a terminal, traverse to a directory where you want to create the new React App's directory.
@@ -189,6 +216,61 @@ The terminal will then refresh to show (if there are errors or warnings they wil
 4. A web browser should automatically open (if not, the default address is `http://localhost:3000/`) to display the application.
 
 ![A web browser displaying the initial React App template running locally](https://raw.githubusercontent.com/RastonLab/.github/main/wiki-images/how-to-create-react-app/how-to-create-react-app-4.png)
+
+---
+
+## Updating a React Application's Dependencies
+
+Over time,dependencies are updated with new features, increased stability, and security updates. To check which dependencies are outdated, run the following command:
+
+```
+npm outdated
+```
+
+A result with outdated dependencies will look like:
+
+```
+Package           Current   Wanted   Latest  Location                       Depended by
+@emotion/react    11.10.4  11.10.5  11.10.5  node_modules/@emotion/react    Virtual-FTIR-Spectrometer
+@emotion/styled   11.10.4  11.10.5  11.10.5  node_modules/@emotion/styled   Virtual-FTIR-Spectrometer
+@mui/material      5.10.7   5.11.1   5.11.1  node_modules/@mui/material     Virtual-FTIR-Spectrometer
+@sentry/react      7.14.0   7.28.0   7.28.0  node_modules/@sentry/react     Virtual-FTIR-Spectrometer
+@sentry/tracing    7.14.0   7.28.0   7.28.0  node_modules/@sentry/tracing   Virtual-FTIR-Spectrometer
+react-redux         8.0.4    8.0.5    8.0.5  node_modules/react-redux       Virtual-FTIR-Spectrometer
+react-router-dom    6.4.1    6.5.0    6.5.0  node_modules/react-router-dom  Virtual-FTIR-Spectrometer
+react-to-print     2.14.7  2.14.10  2.14.10  node_modules/react-to-print    Virtual-FTIR-Spectrometer
+redux-thunk         2.4.1    2.4.2    2.4.2  node_modules/redux-thunk       Virtual-FTIR-Spectrometer
+```
+
+If nothing needs to be updated, the command will return nothing. To update these dependencies, run the following command:
+
+```
+npx npm-check-updates -u
+```
+
+This command will update the `package.json` file with the latest version. A result that successfully updates `package.json` will look like:
+
+```
+[====================] 16/16 100%
+
+ @emotion/react    ^11.10.4  →  ^11.10.5
+ @emotion/styled   ^11.10.4  →  ^11.10.5
+ @mui/material      ^5.10.7  →   ^5.11.1
+ @sentry/react      ^7.14.0  →   ^7.28.0
+ @sentry/tracing    ^7.14.0  →   ^7.28.0
+ react-redux         ^8.0.4  →    ^8.0.5
+ react-router-dom    ^6.4.1  →    ^6.5.0
+ react-to-print     ^2.14.7  →  ^2.14.10
+ redux-thunk         ^2.4.1  →    ^2.4.2
+
+Run npm install to install new versions.
+```
+
+After updating `package.json`, run the following command to install the new versions:
+
+```
+npm install
+```
 
 ---
 
