@@ -12,7 +12,7 @@ Contents
 
   - [How to setup a Unix/Linux environment for React applications](https://github.com/RastonLab/.github/wiki/Tutorials#how-to-setup-a-unixlinux-environment-for-react-applications)
   - [How to create a React application](https://github.com/RastonLab/.github/wiki/Tutorials#how-to-create-a-react-application)
-  - [How to update a React application's dependencies]()
+  - [How to update a React applications' dependencies](https://github.com/RastonLab/.github/wiki/Tutorials#updating-a-react-applications-dependencies)
   - [How to setup a GitHub Action to host a React application on GitHub Pages](https://github.com/RastonLab/.github/wiki/Tutorials#how-to-setup-a-github-action-to-host-a-react-application-on-github-pages)
 
 - [HTML/CSS/JS](https://github.com/RastonLab/.github/wiki/Tutorials#htmlcssjs-tutorials)
@@ -219,7 +219,7 @@ The terminal will then refresh to show (if there are errors or warnings they wil
 
 ---
 
-## Updating a React Application's Dependencies
+## Updating a React Applications' Dependencies
 
 Over time,dependencies are updated with new features, increased stability, and security updates. To check which dependencies are outdated, run the following command:
 
