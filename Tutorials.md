@@ -274,7 +274,7 @@ npm install
 
 ---
 
-## [How to setup a GitHub Action to host a React Application on GitHub Pages]()
+## How to setup a GitHub Action to host a React Application on GitHub Pages
 
 When working in a team, having working examples and demonstrations allows code reviews and sharing to be more efficient. Below we will use a GitHub Action to automatically build a React Application and host on GitHub Pages. The action we will be using is from [JamesIves](https://github.com/JamesIves/github-pages-deploy-action#getting-started-airplane).
 
