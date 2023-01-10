@@ -4,5 +4,19 @@
 - [Onboarding](https://github.com/RastonLab/.github/wiki/Onboarding)
 - Documentation
   - [Web Development Tools](https://github.com/RastonLab/.github/wiki/Web-Developer-Tools)
+- Tutorials
+  - GitHub
+    - How to fork a repository
+    - How to clone a forked repository
+    - How to configure a remote fork
+    - How to sync a for with it's upstream
+    - How to create a pull request to send changes upstream
+  - React
+    - How to setup a Unix/Linux environment for React applications
+    - How to create a React application
+    - How to update a React applications' dependencies
+    - How to setup a GitHub Action to host a React application on GitHub Pages
+  - HTML/CSS/JS
+    - How to setup GitHub Pages for a regular webpage
   - [Tutorials](https://github.com/RastonLab/.github/wiki/Tutorials)
   - [AWS EC2 Flask Application Setup](https://github.com/RastonLab/.github/wiki/AWS-EC2-Flask-Application-Setup)
