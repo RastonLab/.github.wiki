@@ -1,8 +1,8 @@
 # Raston Lab Documentation
 
 - [Home](https://github.com/RastonLab/.github/wiki)
-- [Onboarding](https://github.com/RastonLab/.github/wiki/Onboarding)
 - Documentation
+  - [Onboarding](https://github.com/RastonLab/.github/wiki/Onboarding)
   - [Web Development Tools](https://github.com/RastonLab/.github/wiki/Web-Developer-Tools)
 - Tutorials
   - GitHub
@@ -16,7 +16,7 @@
     - How to create a React application
     - How to update a React applications' dependencies
     - How to setup a GitHub Action to host a React application on GitHub Pages
-  - HTML/CSS/JS
+  - Web (HTML/CSS/JS)
     - How to setup GitHub Pages for a regular webpage
-  - [Tutorials](https://github.com/RastonLab/.github/wiki/Tutorials)
-  - [AWS EC2 Flask Application Setup](https://github.com/RastonLab/.github/wiki/AWS-EC2-Flask-Application-Setup)
+  - Legacy
+    - Amazon Web Services (AWS) Flask Application Setup
