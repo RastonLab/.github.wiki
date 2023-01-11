@@ -3,13 +3,13 @@
 - [Home](https://github.com/RastonLab/.github/wiki)
 - Documentation
   - [Onboarding](https://github.com/RastonLab/.github/wiki/Onboarding)
-  - [Web Development Tools](https://github.com/RastonLab/.github/wiki/Web-Developer-Tools)
+  - [Web development Tools](https://github.com/RastonLab/.github/wiki/Web-development-tools)
 - Tutorials
   - GitHub
     - [How to fork a repository](https://github.com/RastonLab/.github/wiki/How-to-fork-a-repository)
     - [How to clone a forked repository](https://github.com/RastonLab/.github/wiki/How-to-clone-a-forked-repository)
     - [How to configure a remote fork](https://github.com/RastonLab/.github/wiki/How-to-configure-a-remote-fork)
-    - [How to sync a for with it's upstream](https://github.com/RastonLab/.github/wiki/How-to-sync-a-fork-with-its-upstream)
+    - [How to sync a fork upstream](https://github.com/RastonLab/.github/wiki/How-to-sync-a-fork-upstream)
     - [How to create a pull request to send changes upstream](https://github.com/RastonLab/.github/wiki/How-to-create-a-pull-request-to-send-changes-upstream)
   - React
     - [How to setup a Unix/Linux environment for React applications](https://github.com/RastonLab/.github/wiki/How-to-setup-a-Linux-environment-for-React-applications)
