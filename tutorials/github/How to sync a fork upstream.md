@@ -1,4 +1,4 @@
-# [How to sync a fork with its upstream (parent)](https://docs.github.com/en/pull-requests/collaborating-with-pull-requests/working-with-forks/syncing-a-fork)
+# [How to sync a fork upstream](https://docs.github.com/en/pull-requests/collaborating-with-pull-requests/working-with-forks/syncing-a-fork)
 
 Once changes are made upstream (to the parent repository) your personal fork will need to be updated to match.
 
