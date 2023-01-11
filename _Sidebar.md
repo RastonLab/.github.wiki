@@ -1,4 +1,4 @@
-# Raston Lab Documentation
+# Raston Lab Wiki
 
 - [Home](https://github.com/RastonLab/.github/wiki)
 - Documentation
