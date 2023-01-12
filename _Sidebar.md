@@ -11,6 +11,12 @@
     - [How to configure a remote fork](https://github.com/RastonLab/.github/wiki/How-to-configure-a-remote-fork)
     - [How to sync a fork upstream](https://github.com/RastonLab/.github/wiki/How-to-sync-a-fork-upstream)
     - [How to create a pull request to send changes upstream](https://github.com/RastonLab/.github/wiki/How-to-create-a-pull-request-to-send-changes-upstream)
+  - Linode
+    - [How to create a Linode instance](https://github.com/RastonLab/.github/wiki/How-to-create-a-Linode-instance)
+    - [How to create a non-root user with sudo privileges](https://github.com/RastonLab/.github/wiki/How-to-create-a-non-root-user-with-sudo-privileges)
+    - [How to harden a Linode instance](https://github.com/RastonLab/.github/wiki/How-to-harden-a-Linode-instance)
+    - [How to setup a custom domain for an instance](https://github.com/RastonLab/.github/wiki/How-to-setup-a-custom-domain-for-an-instance)
+    - [How to serve flask application with Gunicorn and Nginx](https://github.com/RastonLab/.github/wiki/How-to-serve-flask-application-with-gunicorn-and-nginx)
   - React
     - [How to setup a Unix/Linux environment for React applications](https://github.com/RastonLab/.github/wiki/How-to-setup-a-Linux-environment-for-React-applications)
     - [How to create a React application](https://github.com/RastonLab/.github/wiki/How-to-create-a-React-application)
