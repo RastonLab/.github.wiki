@@ -1,4 +1,4 @@
-# How to harden Linode instance
+# How to harden a Linode instance
 
 It is impossible keep an instance 100% secure. However, preventative measures are still necessary to stay relatively safe.
 
