@@ -1,4 +1,4 @@
-# How to setup a custom domain for your instance
+# How to setup a custom domain for an instance
 
 Domain providers differ in what setting they offer, where those are located in the interface, and what those settings are called. The following shows the two records your domain provider needs:
 
