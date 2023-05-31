@@ -13,8 +13,8 @@
     - [How to sync a fork upstream](https://github.com/RastonLab/.github/wiki/How-to-sync-a-fork-upstream)
     - [How to create a pull request to send changes upstream](https://github.com/RastonLab/.github/wiki/How-to-create-a-pull-request-to-send-changes-upstream)
   - Oracle Cloud
-    - [Setting Up Cluster Access](https://docs.oracle.com/en-us/iaas/Content/ContEng/Tasks/contengdownloadkubeconfigfile.htm)
-    - [Accessing a Cluster Using the Kubernetes Dashboard](https://docs.oracle.com/en-us/iaas/Content/ContEng/Tasks/contengstartingk8sdashboard.htm)
+    - [Setting Up Cluster Access](https://github.com/RastonLab/.github/wiki/Oracle-Cloud-Resources#setting-up-cluster-access)
+    - [Accessing a Cluster Using the Kubernetes Dashboard](https://github.com/RastonLab/.github/wiki/Oracle-Cloud-Resources#accessing-a-cluster-using-the-kubernetes-dashboard)
   - Linode
     - [How to create a Linode instance](https://github.com/RastonLab/.github/wiki/How-to-create-a-Linode-instance)
     - [How to create a non-root user with sudo privileges](https://github.com/RastonLab/.github/wiki/How-to-create-a-non-root-user-with-sudo-privileges)
