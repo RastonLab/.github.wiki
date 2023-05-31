@@ -4,6 +4,7 @@
 - Documentation
   - [Onboarding](https://github.com/RastonLab/.github/wiki/Onboarding)
   - [Web development Tools](https://github.com/RastonLab/.github/wiki/Web-development-tools)
+  - [Oracle Cloud Documentation](https://github.com/RastonLab/.github/wiki/Oracle-Cloud-Resources#documentation)
 - Tutorials
   - GitHub
     - [How to fork a repository](https://github.com/RastonLab/.github/wiki/How-to-fork-a-repository)
@@ -11,6 +12,9 @@
     - [How to configure a remote fork](https://github.com/RastonLab/.github/wiki/How-to-configure-a-remote-fork)
     - [How to sync a fork upstream](https://github.com/RastonLab/.github/wiki/How-to-sync-a-fork-upstream)
     - [How to create a pull request to send changes upstream](https://github.com/RastonLab/.github/wiki/How-to-create-a-pull-request-to-send-changes-upstream)
+  - Oracle Cloud
+    - [Setting Up Cluster Access](https://docs.oracle.com/en-us/iaas/Content/ContEng/Tasks/contengdownloadkubeconfigfile.htm)
+    - [Accessing a Cluster Using the Kubernetes Dashboard](https://docs.oracle.com/en-us/iaas/Content/ContEng/Tasks/contengstartingk8sdashboard.htm)
   - Linode
     - [How to create a Linode instance](https://github.com/RastonLab/.github/wiki/How-to-create-a-Linode-instance)
     - [How to create a non-root user with sudo privileges](https://github.com/RastonLab/.github/wiki/How-to-create-a-non-root-user-with-sudo-privileges)
