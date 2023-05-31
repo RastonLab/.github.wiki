@@ -3,5 +3,5 @@
 ## [What is Kubernetes?](https://www.oracle.com/cloud/cloud-native/container-engine-kubernetes/what-is-kubernetes/)
 ---
 # Tutorials
-## [Setting Up Cluster Access](https://github.com/RastonLab/.github/wiki/Oracle-Cloud-Resources#setting-up-cluster-access)
-## [Accessing a Cluster Using the Kubernetes Dashboard](https://github.com/RastonLab/.github/wiki/Oracle-Cloud-Resources#accessing-a-cluster-using-the-kubernetes-dashboard)
+## [Setting Up Cluster Access](https://docs.oracle.com/en-us/iaas/Content/ContEng/Tasks/contengdownloadkubeconfigfile.htm)
+## [Accessing a Cluster Using the Kubernetes Dashboard](https://docs.oracle.com/en-us/iaas/Content/ContEng/Tasks/contengstartingk8sdashboard.htm)
