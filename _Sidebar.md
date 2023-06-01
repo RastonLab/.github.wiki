@@ -15,6 +15,7 @@
   - Oracle Cloud
     - [Setting Up Cluster Access](https://github.com/RastonLab/.github/wiki/Oracle-Cloud-Resources#setting-up-cluster-access)
     - [Accessing a Cluster Using the Kubernetes Dashboard](https://github.com/RastonLab/.github/wiki/Oracle-Cloud-Resources#accessing-a-cluster-using-the-kubernetes-dashboard)
+    - [Oracle Cloud FTIR Diagrams](https://github.com/RastonLab/.github/wiki/Oracle-Cloud-FTIR-Diagrams)
   - Linode
     - [How to create a Linode instance](https://github.com/RastonLab/.github/wiki/How-to-create-a-Linode-instance)
     - [How to create a non-root user with sudo privileges](https://github.com/RastonLab/.github/wiki/How-to-create-a-non-root-user-with-sudo-privileges)
