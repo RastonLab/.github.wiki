@@ -12,22 +12,25 @@
     - [How to configure a remote fork](https://github.com/RastonLab/.github/wiki/How-to-configure-a-remote-fork)
     - [How to sync a fork upstream](https://github.com/RastonLab/.github/wiki/How-to-sync-a-fork-upstream)
     - [How to create a pull request to send changes upstream](https://github.com/RastonLab/.github/wiki/How-to-create-a-pull-request-to-send-changes-upstream)
-  - Oracle Cloud
-    - [Setting Up Cluster Access](https://github.com/RastonLab/.github/wiki/Oracle-Cloud-Resources#setting-up-cluster-access)
-    - [Accessing a Cluster Using the Kubernetes Dashboard](https://github.com/RastonLab/.github/wiki/Oracle-Cloud-Resources#accessing-a-cluster-using-the-kubernetes-dashboard)
-    - [Oracle Cloud FTIR Diagrams](https://github.com/RastonLab/.github/wiki/Oracle-Cloud-FTIR-Diagrams)
   - Linode
     - [How to create a Linode instance](https://github.com/RastonLab/.github/wiki/How-to-create-a-Linode-instance)
     - [How to create a non-root user with sudo privileges](https://github.com/RastonLab/.github/wiki/How-to-create-a-non-root-user-with-sudo-privileges)
     - [How to harden a Linode instance](https://github.com/RastonLab/.github/wiki/How-to-harden-a-Linode-instance)
     - [How to setup a custom domain for an instance](https://github.com/RastonLab/.github/wiki/How-to-setup-a-custom-domain-for-an-instance)
     - [How to serve flask application with Gunicorn and Nginx](https://github.com/RastonLab/.github/wiki/How-to-serve-flask-application-with-gunicorn-and-nginx)
+  - Oracle Cloud
+    - [Setting Up Cluster Access](https://github.com/RastonLab/.github/wiki/Oracle-Cloud-Resources#setting-up-cluster-access)
+    - [Accessing a Cluster Using the Kubernetes Dashboard](https://github.com/RastonLab/.github/wiki/Oracle-Cloud-Resources#accessing-a-cluster-using-the-kubernetes-dashboard)
+    - [Oracle Cloud FTIR Diagrams](https://github.com/RastonLab/.github/wiki/Oracle-Cloud-FTIR-Diagrams)
   - React
     - [How to setup a Unix/Linux environment for React applications](https://github.com/RastonLab/.github/wiki/How-to-setup-a-Linux-environment-for-React-applications)
     - [How to create a React application](https://github.com/RastonLab/.github/wiki/How-to-create-a-React-application)
     - [How to update a React application dependencies](https://github.com/RastonLab/.github/wiki/How-to-update-a-React-application-dependencies)
     - [How to setup a GitHub Action to host a React application on GitHub Pages](https://github.com/RastonLab/.github/wiki/How-to-setup-a-GitHub-Action-to-host-a-React-application-on-GitHub-Pages)
+  - Scalable Vector Graphics (SVGs)
+    - [How to convert an SVG to a React component]()
   - Web (HTML/CSS/JS)
     - [How to setup GitHub Pages for a regular webpage](https://github.com/RastonLab/.github/wiki/How-to-setup-GitHub-Pages-for-a-regular-webpage)
-  - Legacy
+- Legacy Tutorials
+  - AWS
     - [Amazon Web Services (AWS) Flask Application Setup](https://github.com/RastonLab/.github/wiki/AWS-Flask-Application-Setup)
