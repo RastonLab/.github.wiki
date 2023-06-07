@@ -28,7 +28,7 @@
     - [How to update a React application dependencies](https://github.com/RastonLab/.github/wiki/How-to-update-a-React-application-dependencies)
     - [How to setup a GitHub Action to host a React application on GitHub Pages](https://github.com/RastonLab/.github/wiki/How-to-setup-a-GitHub-Action-to-host-a-React-application-on-GitHub-Pages)
   - Scalable Vector Graphics (SVGs)
-    - [How to convert an SVG to a React component]()
+    - [How to convert an SVG to a React component](https://github.com/RastonLab/.github/wiki/How-to-convert-an-SVG-to-a-React-component)
   - Web (HTML/CSS/JS)
     - [How to setup GitHub Pages for a regular webpage](https://github.com/RastonLab/.github/wiki/How-to-setup-GitHub-Pages-for-a-regular-webpage)
 - Legacy Tutorials
