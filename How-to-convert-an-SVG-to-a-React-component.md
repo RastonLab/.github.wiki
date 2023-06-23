@@ -40,6 +40,20 @@ To complete this task, we will use the [SVGR Playground](https://react-svgr.com/
   }}
   ```
 
+- The detector mirror groups: `flat-rotatable-mirror-insb` and `flat-rotatable-mirror-mct` need to be provided the correct props for the `display` property:
+
+  ```
+  style={{
+      display: props.detector.insbMirror,
+  }}
+  ```
+
+  ```
+  style={{
+      display: props.detector.mctMirror,
+  }}
+  ```
+
 - The source laser groups: `tungsten-beam` and `globar-beam` need to be provided the correct props for the `display` property:
 
   ```
@@ -51,6 +65,34 @@ To complete this task, we will use the [SVGR Playground](https://react-svgr.com/
   ```
   style={{
       display: props.source.tungsten,
+  }}
+  ```
+
+- The source laser groups: `flat-rotatable-mirror-globar` and `flat-rotatable-mirror-tungsten` need to be provided the correct props for the `display` property:
+
+  ```
+  style={{
+      display: props.source.globarMirror,
+  }}
+  ```
+
+  ```
+  style={{
+      display: props.source.tungstenMirror,
+  }}
+  ```
+
+- The beamsplitter groups: `beamsplitter-caf2` and `beamsplitter-znse` need to be provided the correct props for the `display` property:
+
+  ```
+  style={{
+      display: props.beamsplitter.caf2,
+  }}
+  ```
+
+  ```
+  style={{
+      display: props.beamsplitter.znse,
   }}
   ```
 
