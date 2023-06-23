@@ -26,7 +26,7 @@ To complete this task, we will use the [SVGR Playground](https://react-svgr.com/
 
 - The SVGO config above is setup to remove `height` and `width` parameters but they may be present.
 
-- The detector laser groups: `mct-laser` and `insb-laser` need to be provided the correct props for the `display` property:
+- The detector laser groups: `mct-beam` and `insb-beam` need to be provided the correct props for the `display` property:
 
   ```
   style={{
@@ -40,7 +40,7 @@ To complete this task, we will use the [SVGR Playground](https://react-svgr.com/
   }}
   ```
 
-- The source laser groups: `tungsten-laser` and `globar-laser` need to be provided the correct props for the `display` property:
+- The source laser groups: `tungsten-beam` and `globar-beam` need to be provided the correct props for the `display` property:
 
   ```
   style={{
