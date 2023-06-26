@@ -63,14 +63,14 @@ To complete this task, we will use the [SVGR Playground](https://react-svgr.com/
   - `flat-rotatable-mirror-insb`
     ```
     style={{
-        display: props.detector.insbMirror,
+        display: props.detector.insb,
     }}
     ```
 
   - `flat-rotatable-mirror-mct`
     ```
     style={{
-        display: props.detector.mctMirror,
+        display: props.detector.mct,
     }}
     ```
 
@@ -95,14 +95,14 @@ To complete this task, we will use the [SVGR Playground](https://react-svgr.com/
   - `flat-rotatable-mirror-globar`
     ```
     style={{
-        display: props.source.globarMirror,
+        display: props.source.globar,
     }}
     ```
 
   - `flat-rotatable-mirror-tungsten`
     ```
     style={{
-        display: props.source.tungstenMirror,
+        display: props.source.tungsten,
     }}
     ```
 
