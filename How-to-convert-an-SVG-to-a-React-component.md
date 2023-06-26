@@ -42,64 +42,32 @@ To complete this task, we will use the [SVGR Playground](https://react-svgr.com/
     }}
     ```
 
-- The detector laser groups:
+- The detector and detector laser groups:
 
-  - `beam-insb`
+  - `flat-rotatable-mirror-insb` and `beam-insb`
     ```
     style={{
         display: props.detector.insb,
     }}
     ```
 
-  - `beam-mct`
+  - `flat-rotatable-mirror-mct` and `beam-mct`
     ```
     style={{
         display: props.detector.mct,
     }}
     ```
 
-- The detector mirror groups:
+- The source and source laser groups:
 
-  - `flat-rotatable-mirror-insb`
-    ```
-    style={{
-        display: props.detector.insb,
-    }}
-    ```
-
-  - `flat-rotatable-mirror-mct`
-    ```
-    style={{
-        display: props.detector.mct,
-    }}
-    ```
-
-- The source laser groups:
-
-  - `beam-globar`
+  - `flat-rotatable-mirror-globar` and `beam-globar`
     ```
     style={{
         display: props.source.globar,
     }}
     ```
 
-  - `beam-tungsten`
-    ```
-    style={{
-        display: props.source.tungsten,
-    }}
-    ```
-
-- The source laser groups:
-
-  - `flat-rotatable-mirror-globar`
-    ```
-    style={{
-        display: props.source.globar,
-    }}
-    ```
-
-  - `flat-rotatable-mirror-tungsten`
+  - `flat-rotatable-mirror-tungsten` and `beam-tungsten`
     ```
     style={{
         display: props.source.tungsten,
