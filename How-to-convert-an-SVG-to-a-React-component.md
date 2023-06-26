@@ -26,88 +26,100 @@ To complete this task, we will use the [SVGR Playground](https://react-svgr.com/
 
 - The SVGO config above is setup to remove `height` and `width` parameters but they may be present.
 
-- The beamsplitter groups: `beamsplitter-caf2` and `beamsplitter-znse` need to be provided the correct props for the `display` property:
+- The beamsplitter groups:
 
-  ```
-  style={{
-      display: props.beamsplitter.caf2,
-  }}
-  ```
+  - `beamsplitter-caf2`
+    ```
+    style={{
+        display: props.beamsplitter.caf2,
+    }}
+    ```
 
-  ```
-  style={{
-      display: props.beamsplitter.znse,
-  }}
-  ```
+  - `beamsplitter-znse`
+    ```
+    style={{
+        display: props.beamsplitter.znse,
+    }}
+    ```
 
-- The detector laser groups: `mct-beam` and `insb-beam` need to be provided the correct props for the `display` property:
+- The detector laser groups:
 
-  ```
-  style={{
-      display: props.detector.insb,
-  }}
-  ```
+  - `beam-insb`
+    ```
+    style={{
+        display: props.detector.insb,
+    }}
+    ```
 
-  ```
-  style={{
-      display: props.detector.mct,
-  }}
-  ```
+  - `beam-mct`
+    ```
+    style={{
+        display: props.detector.mct,
+    }}
+    ```
 
-- The detector mirror groups: `flat-rotatable-mirror-insb` and `flat-rotatable-mirror-mct` need to be provided the correct props for the `display` property:
+- The detector mirror groups:
 
-  ```
-  style={{
-      display: props.detector.insbMirror,
-  }}
-  ```
+  - `flat-rotatable-mirror-insb`
+    ```
+    style={{
+        display: props.detector.insbMirror,
+    }}
+    ```
 
-  ```
-  style={{
-      display: props.detector.mctMirror,
-  }}
-  ```
+  - `flat-rotatable-mirror-mct`
+    ```
+    style={{
+        display: props.detector.mctMirror,
+    }}
+    ```
 
-- The source laser groups: `tungsten-beam` and `globar-beam` need to be provided the correct props for the `display` property:
+- The source laser groups:
 
-  ```
-  style={{
-      display: props.source.globar,
-  }}
-  ```
+  - `beam-globar`
+    ```
+    style={{
+        display: props.source.globar,
+    }}
+    ```
 
-  ```
-  style={{
-      display: props.source.tungsten,
-  }}
-  ```
+  - `beam-tungsten`
+    ```
+    style={{
+        display: props.source.tungsten,
+    }}
+    ```
 
-- The source laser groups: `flat-rotatable-mirror-globar` and `flat-rotatable-mirror-tungsten` need to be provided the correct props for the `display` property:
+- The source laser groups:
 
-  ```
-  style={{
-      display: props.source.globarMirror,
-  }}
-  ```
+  - `flat-rotatable-mirror-globar`
+    ```
+    style={{
+        display: props.source.globarMirror,
+    }}
+    ```
 
-  ```
-  style={{
-      display: props.source.tungstenMirror,
-  }}
-  ```
+  - `flat-rotatable-mirror-tungsten`
+    ```
+    style={{
+        display: props.source.tungstenMirror,
+    }}
+    ```
 
-- The window IDs: ``, ``, ``, and `` need to be provided the correct props for the `display` property:
+- The window IDs:
 
-  ```
-  style={{
-      display: props.window.caf2,
-  }}
-  ```
+  - `sample-compartment-caf2`
+    ```
+    style={{
+        display: props.window.caf2,
+    }}
+    ```
 
-  ```
-  style={{
-      display: props.window.znse,
-  }}
-  ```
+  - `sample-compartment-znse`
+    ```
+    style={{
+        display: props.window.znse,
+    }}
+    ```
 
 - Some groups may have a hardcoded `display` property that needs to be removed if they need to me animated.
