@@ -26,6 +26,20 @@ To complete this task, we will use the [SVGR Playground](https://react-svgr.com/
 
 - The SVGO config above is setup to remove `height` and `width` parameters but they may be present.
 
+- The beamsplitter groups: `beamsplitter-caf2` and `beamsplitter-znse` need to be provided the correct props for the `display` property:
+
+  ```
+  style={{
+      display: props.beamsplitter.caf2,
+  }}
+  ```
+
+  ```
+  style={{
+      display: props.beamsplitter.znse,
+  }}
+  ```
+
 - The detector laser groups: `mct-beam` and `insb-beam` need to be provided the correct props for the `display` property:
 
   ```
@@ -82,17 +96,17 @@ To complete this task, we will use the [SVGR Playground](https://react-svgr.com/
   }}
   ```
 
-- The beamsplitter groups: `beamsplitter-caf2` and `beamsplitter-znse` need to be provided the correct props for the `display` property:
+- The window IDs: ``, ``, ``, and `` need to be provided the correct props for the `display` property:
 
   ```
   style={{
-      display: props.beamsplitter.caf2,
+      display: props.window.caf2,
   }}
   ```
 
   ```
   style={{
-      display: props.beamsplitter.znse,
+      display: props.window.znse,
   }}
   ```
 
