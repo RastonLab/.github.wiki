@@ -84,3 +84,23 @@ Keep the folder as `/(root)` and press `Save`.
 ![GitHub repository showing the github-pages deployment history. 'View deployment' is circled](https://raw.githubusercontent.com/RastonLab/.github/main/wiki-images/how-to-create-react-ghpages-action/how-to-create-react-ghpages-action-12.png)
 
 ![A web browser running the newly hosted React App from the repository](https://raw.githubusercontent.com/RastonLab/.github/main/wiki-images/how-to-create-react-ghpages-action/how-to-create-react-ghpages-action-13.png)
+
+---
+
+**NOTE**
+
+If using the default GitHub Pages domain (`username.github.io`)
+- `package.json`
+  - `homepage` should be set to: `https://username.github.io/repository-name`
+- `public/404.html`
+  - `pathSegmentsToKeep` should be set to: `1`
+- `src/index.js`
+  - If using React Router, the BrowerRouter `basename` should be set to: `/repository-name`
+
+If using a custom domain:
+- `package.json`
+  - `homepage` should be set to that domain.
+- `public/404.html`
+  - `pathSegmentsToKeep` should be set to: `0`
+- `src/index.js`
+  - If using React Router, the BrowerRouter `basename` should be set to: `/`
