@@ -124,6 +124,7 @@ sudo vim /etc/systemd/system/Virtual-FTIR-Functions.service
 > WorkingDirectory=/home/nick/Virtual-FTIR-Functions
 > Environment="PATH=/home/nick/Virtual-FTIR-Functions/venv/bin"
 > ExecStart=/home/nick/Virtual-FTIR-Functions/venv/bin/gunicorn --workers 3 --bind unix:Virtual-FTIR-Functions.sock -m 007 wsgi:app
+> Restart=always
 >
 > [Install]
 > WantedBy=multi-user.target
