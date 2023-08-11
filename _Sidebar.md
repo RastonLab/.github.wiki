@@ -25,6 +25,3 @@
     - [How to convert an SVG to a React component](https://github.com/RastonLab/.github/wiki/How-to-convert-an-SVG-to-a-React-component)
   - Web (HTML/CSS/JS)
     - [How to setup GitHub Pages for a regular webpage](https://github.com/RastonLab/.github/wiki/How-to-setup-GitHub-Pages-for-a-regular-webpage)
-- Legacy Tutorials
-  - AWS
-    - [Amazon Web Services (AWS) Flask Application Setup](https://github.com/RastonLab/.github/wiki/AWS-Flask-Application-Setup)
