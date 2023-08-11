@@ -12,8 +12,6 @@
     - [Oracle Cloud FTIR Diagrams](https://github.com/RastonLab/.github/wiki/Oracle-Cloud-FTIR-Diagrams)
   - React
     - [How to setup a Unix/Linux environment for React applications](https://github.com/RastonLab/.github/wiki/How-to-setup-a-Linux-environment-for-React-applications)
-    - [How to create a React application](https://github.com/RastonLab/.github/wiki/How-to-create-a-React-application)
-    - [How to update a React application dependencies](https://github.com/RastonLab/.github/wiki/How-to-update-a-React-application-dependencies)
     - [How to setup a GitHub Action to host a React application on GitHub Pages](https://github.com/RastonLab/.github/wiki/How-to-setup-a-GitHub-Action-to-host-a-React-application-on-GitHub-Pages)
   - Web (HTML/CSS/JS)
     - [How to setup GitHub Pages for a regular webpage](https://github.com/RastonLab/.github/wiki/How-to-setup-GitHub-Pages-for-a-regular-webpage)
