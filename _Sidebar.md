@@ -1,8 +1,6 @@
 # Raston Lab Wiki
 
 - [Home](https://github.com/RastonLab/.github/wiki)
-- Documentation
-  - [Web development Tools](https://github.com/RastonLab/.github/wiki/Web-development-tools)
 - Tutorials
   - React
     - [How to setup a Unix/Linux environment for React applications](https://github.com/RastonLab/.github/wiki/How-to-setup-a-Linux-environment-for-React-applications)
