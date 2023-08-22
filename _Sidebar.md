@@ -2,7 +2,6 @@
 
 - [Home](https://github.com/RastonLab/.github/wiki)
 - Documentation
-  - [Onboarding](https://github.com/RastonLab/.github/wiki/Onboarding)
   - [Web development Tools](https://github.com/RastonLab/.github/wiki/Web-development-tools)
 - Tutorials
   - React
